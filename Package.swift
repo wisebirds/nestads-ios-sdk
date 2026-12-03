@@ -21,8 +21,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "NestAdsSDK",
-      url: "https://github.com/wisebirds/nestads-ios-sdk/releases/download/2.21.0/NestAdsSDK.xcframework.zip",
-      checksum: "2ccefae9d2b313d43597bd05e1ea4f1451c5b8f6fead1faab7dd3538b27a536b"
+      url: "https://github.com/wisebirds/nestads-ios-sdk/releases/download/2.22.0/NestAdsSDK.xcframework.zip",
+      checksum: "ebb3217abda931f1fdbcc0b5609950cf0f8c16186d8d7f57a8890edecab7d6ed"
     ),
     .target(
       name: "NestAdsSDKWrapper",
