@@ -16,13 +16,13 @@ let package = Package(
     ),
   ],
   dependencies: [
-    .package(url: "https://github.com/wisebirds/nestads-ios-sdk-kmp", exact: "3.0.1"),
+    .package(url: "https://github.com/wisebirds/nestads-ios-sdk-kmp", exact: "3.0.2"),
   ],
   targets: [
     .binaryTarget(
       name: "NestAdsSDK",
-      url: "https://github.com/wisebirds/nestads-ios-sdk/releases/download/2.22.2/NestAdsSDK.xcframework.zip",
-      checksum: "374d2cf6c3311154cc3714e017c405c28c1089a0c5ad46d769556a36bb61f788"
+      url: "https://github.com/wisebirds/nestads-ios-sdk/releases/download/2.22.3/NestAdsSDK.xcframework.zip",
+      checksum: "a08001020a96c97feaa6528dee287448e8dbe78560c2a3f62465153a926abb33"
     ),
     .target(
       name: "NestAdsSDKWrapper",
